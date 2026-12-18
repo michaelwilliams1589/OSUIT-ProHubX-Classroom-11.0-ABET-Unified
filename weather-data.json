@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T19:43:49.770290+00:00",
-  "lastAttemptAt": "2026-12-18T19:43:49.770290+00:00",
+  "generatedAt": "2026-12-18T23:39:31.819230+00:00",
+  "lastAttemptAt": "2026-12-18T23:39:31.819230+00:00",
   "status": "ok",
   "locations": {
     "okmulgee, ok": {
@@ -12,35 +12,35 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-18T13:00:00-06:00",
-        "endTime": "2026-12-18T14:00:00-06:00",
+        "startTime": "2026-12-18T17:00:00-06:00",
+        "endTime": "2026-12-18T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 50,
+        "temperature": 49,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 1
+          "value": 0
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": -0.5555555555555556
+          "value": -1.1111111111111112
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
           "value": 48
         },
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
         "detailedForecast": ""
       },
       "periods": [
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-18T13:00:00-06:00",
+          "startTime": "2026-12-18T17:00:00-06:00",
           "endTime": "2026-12-18T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 52,
@@ -48,13 +48,13 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 1
+            "value": 0
           },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 52. Southwest wind 0 to 5 mph."
+          "windSpeed": "0 mph",
+          "windDirection": "",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 52. East wind around 0 mph."
         },
         {
           "number": 2,
@@ -304,7 +304,7 @@
           "detailedForecast": "Mostly clear, with a low around 24. Southwest wind 0 to 5 mph."
         }
       ],
-      "updated": "2026-12-18T19:43:49.770290+00:00",
+      "updated": "2026-12-18T23:39:31.819230+00:00",
       "stale": false
     },
     "tulsa, ok": {
@@ -315,35 +315,35 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-18T13:00:00-06:00",
-        "endTime": "2026-12-18T14:00:00-06:00",
+        "startTime": "2026-12-18T17:00:00-06:00",
+        "endTime": "2026-12-18T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 49,
+        "temperature": 48,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 4
+          "value": 0
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 0
+          "value": -0.5555555555555556
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 52
+          "value": 51
         },
         "windSpeed": "5 mph",
-        "windDirection": "S",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "windDirection": "E",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
         "detailedForecast": ""
       },
       "periods": [
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-18T13:00:00-06:00",
+          "startTime": "2026-12-18T17:00:00-06:00",
           "endTime": "2026-12-18T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 51,
@@ -351,13 +351,13 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 4
+            "value": 0
           },
           "windSpeed": "5 mph",
-          "windDirection": "SE",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 51. Southeast wind around 5 mph."
+          "windDirection": "E",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 51. East wind around 5 mph."
         },
         {
           "number": 2,
@@ -607,7 +607,7 @@
           "detailedForecast": "Mostly clear, with a low around 25. Southwest wind around 5 mph."
         }
       ],
-      "updated": "2026-12-18T19:43:49.770290+00:00",
+      "updated": "2026-12-18T23:39:31.819230+00:00",
       "stale": false
     },
     "bixby, ok": {
@@ -618,35 +618,35 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-18T13:00:00-06:00",
-        "endTime": "2026-12-18T14:00:00-06:00",
+        "startTime": "2026-12-18T17:00:00-06:00",
+        "endTime": "2026-12-18T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 50,
+        "temperature": 48,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 5
+          "value": 0
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 0
+          "value": -0.5555555555555556
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 50
+          "value": 51
         },
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
         "detailedForecast": ""
       },
       "periods": [
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-18T13:00:00-06:00",
+          "startTime": "2026-12-18T17:00:00-06:00",
           "endTime": "2026-12-18T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 52,
@@ -654,13 +654,13 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 5
+            "value": 0
           },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "SE",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 52, with temperatures falling to around 48 in the afternoon. Southeast wind 0 to 5 mph."
+          "windSpeed": "0 mph",
+          "windDirection": "",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny. High near 52, with temperatures falling to around 48 in the afternoon. East wind around 0 mph."
         },
         {
           "number": 2,
@@ -910,7 +910,7 @@
           "detailedForecast": "Mostly clear, with a low around 25. Southwest wind around 5 mph."
         }
       ],
-      "updated": "2026-12-18T19:43:49.770290+00:00",
+      "updated": "2026-12-18T23:39:31.819230+00:00",
       "stale": false
     },
     "stillwater, ok": {
@@ -921,10 +921,10 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-18T13:00:00-06:00",
-        "endTime": "2026-12-18T14:00:00-06:00",
+        "startTime": "2026-12-18T17:00:00-06:00",
+        "endTime": "2026-12-18T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 51,
+        "temperature": 49,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
@@ -933,14 +933,14 @@
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 0
+          "value": -1.1111111111111112
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
           "value": 48
         },
-        "windSpeed": "6 mph",
-        "windDirection": "WNW",
+        "windSpeed": "3 mph",
+        "windDirection": "NNW",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
         "shortForecast": "Sunny",
         "detailedForecast": ""
@@ -949,7 +949,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-18T13:00:00-06:00",
+          "startTime": "2026-12-18T17:00:00-06:00",
           "endTime": "2026-12-18T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 52,
@@ -959,11 +959,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "3 to 7 mph",
-          "windDirection": "NW",
+          "windSpeed": "3 mph",
+          "windDirection": "NNW",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 52. Northwest wind 3 to 7 mph."
+          "detailedForecast": "Sunny, with a high near 52. North northwest wind around 3 mph."
         },
         {
           "number": 2,
@@ -1213,7 +1213,7 @@
           "detailedForecast": "Mostly clear, with a low around 24."
         }
       ],
-      "updated": "2026-12-18T19:43:49.770290+00:00",
+      "updated": "2026-12-18T23:39:31.819230+00:00",
       "stale": false
     },
     "oklahoma city, ok": {
@@ -1224,10 +1224,10 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-18T13:00:00-06:00",
-        "endTime": "2026-12-18T14:00:00-06:00",
+        "startTime": "2026-12-18T17:00:00-06:00",
+        "endTime": "2026-12-18T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 50,
+        "temperature": 49,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
@@ -1236,14 +1236,14 @@
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 0
+          "value": -2.2222222222222223
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 50
+          "value": 44
         },
-        "windSpeed": "8 mph",
-        "windDirection": "NW",
+        "windSpeed": "6 mph",
+        "windDirection": "NNW",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
         "shortForecast": "Sunny",
         "detailedForecast": ""
@@ -1252,7 +1252,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-18T13:00:00-06:00",
+          "startTime": "2026-12-18T17:00:00-06:00",
           "endTime": "2026-12-18T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 51,
@@ -1262,11 +1262,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "6 to 10 mph",
-          "windDirection": "NW",
+          "windSpeed": "6 mph",
+          "windDirection": "NNW",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 51. Northwest wind 6 to 10 mph."
+          "detailedForecast": "Sunny, with a high near 51. North northwest wind around 6 mph."
         },
         {
           "number": 2,
@@ -1516,7 +1516,7 @@
           "detailedForecast": "Mostly clear, with a low around 26."
         }
       ],
-      "updated": "2026-12-18T19:43:49.770290+00:00",
+      "updated": "2026-12-18T23:39:31.819230+00:00",
       "stale": false
     }
   }
